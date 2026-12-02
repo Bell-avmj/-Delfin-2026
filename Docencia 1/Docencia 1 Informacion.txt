@@ -1,0 +1,17 @@
+Docencia 1 Planta Baja
+-Area Recursos Humanos
+Cuenta con 4 Oficinas una de ellas una oficina para el despacho de RH.
+
+-Area de Finanzas
+Oficina entrada caja de cobro de servicios.
+El area de finanzas cuenta con 5 oficinas una de ellas una oficina grande para los procesos financieros, oficina para el abogado general y una oficina para el SITE redes.
+
+Docencia 1 Planta Alta
+Area rectoria-vinculacion cuenta con un despacho, 2 baños, un SITE y 12 oficinas en total contando que una oficina esta desmantelada sin uso
+
+Información de Docencia 1
+Planta Baja cuenta con 8 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 101 al 108.
+Planta Alta cuenta con 8 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 201 al 208.
+2 baños en la planta baja.
+Una mini oficina de gestion de extracurriculares.
+Auditorio con capacidad de 110 personas.

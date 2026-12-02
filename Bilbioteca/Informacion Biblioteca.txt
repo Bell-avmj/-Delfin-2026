@@ -1,0 +1,12 @@
+Biblioteca
+Cuenta con 2 oficinas y 2 para los alumnos de la carrera de negocios y mercadotecnia.
+La oficina uno es donde la administración de biblioteca opera, la segunda oficina es donde servicios escolares opera los diferentes servicios académicos de la universidad.
+Cuenta con 2 oficinas actualmente sin uso antes de realizaban areas de salud que fueron reubicadas en Docencia 4.
+
+Información General
+2 baños.
+1 detector de metales.
+1 despacho de registro de libros.
+Capacidad para 30 alumnos en una sala de lectura silenciosa.
+Espacios de cómputo ubicados alrededor de las áreas de libros.
+1 Site redes.

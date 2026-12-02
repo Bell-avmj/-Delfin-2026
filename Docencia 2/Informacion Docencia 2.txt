@@ -1,0 +1,14 @@
+Docencia 2 Areas Administrativas Planta Baja 
+El area cuenta con 2 baños, 9 oficinas, una es de dirección de gastronomía y otra es de sala de juntas y cuenta con un SITE redes.
+
+Docencia 2 Planta Alta Area Negocios
+Cuenta con 4 oficinas para la gestion de procesos de la carrera.
+
+Docencia 2 Areas Administrativas Planta Alta
+Cuenta con 12 oficinas total contando un salon desmantelado y una area de juntas, 2 despachos y 2 baños para los administradores.
+
+Información de Docencia 1
+Planta Baja cuenta con 5 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 201 al 205.
+Planta Alta cuenta con 12 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 201 al 212.
+2 baños en la planta baja.
+Auditorio con capacidad de 110 personas.

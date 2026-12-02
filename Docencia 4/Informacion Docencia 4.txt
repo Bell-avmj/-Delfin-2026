@@ -1,0 +1,24 @@
+Docencia 4 Planta Alta Area administrativa
+Cuenta con 6 oficinas junto con un despacho.
+
+Laboratorios Planta Baja con capacidad de 25 alumnos por laboratorio
+Mecanoterapia
+Electroterapia
+Hidroterapia
+Clínica de Rehabilitación con equipo de salud.
+
+Laboratorios Planta Alta con capacidad de 25 alumnos
+Laboratorio de computo.
+Centro de Simulación Medica.
+Biomédico.
+Aula Google.
+
+Información de Docencia 4
+Planta Baja cuenta con 2 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 1 al 2.
+Planta Alta cuenta con 2 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 3 al 4.
+2 baños en la planta baja.
+2 baños en la planta alta.
+Auditorio con capacidad de 40 personas.
+Cuenta con 3 oficinas de sistemas, 1 para visualización de camaras y 2 sites redes.
+Cuenta con un elevador hacia al segundo piso.
+1 bodega planta alta al lado de auditorio.

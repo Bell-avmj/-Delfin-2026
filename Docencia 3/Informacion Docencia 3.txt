@@ -1,0 +1,19 @@
+Docencia 1 Planta Baja Area administrativa
+Cuenta con 9 oficinas mas un SITE redes, ahi se cuenta la salas de juntas y el area de Posgrados. Cuenta con 2 baños para los administrativos.
+
+Docencia 1 Planta Alta Area administrativa
+Cuenta con 11 oficinas, contando oficina almacén, sala de juntas, area SEED. Cuenta con 2 baños para administrativos.
+
+Laboratorios Planta Baja 
+IOT capacidad de 25 personas con proyector.
+Redes con capacidad de 25 personas con proyector.
+Bases de datos con capacidad de 25 personas con equipo de computo y proyector.
+
+Laboratorios Planta Alta
+Realidades mixtas cuenta con capacidad de 30 alumnos con proyector y equipo de impresión 3D
+
+Información de Docencia 3
+Planta Baja cuenta con 3 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 101 al 203.
+Planta Alta cuenta con 9 aulas con capacidad de 25 alumnos por aula con un proyector cada aula enumeradas del 201 al 209.
+2 baños en la planta baja.
+Auditorio con capacidad de 50 personas.
